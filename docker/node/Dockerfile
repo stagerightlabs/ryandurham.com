@@ -1,3 +1,3 @@
 FROM node:22-alpine
 
-RUN npm install -g pnpm@12.11.2
+RUN npm install -g pnpm@12.31.0
